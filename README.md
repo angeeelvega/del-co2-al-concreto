@@ -1,6 +1,6 @@
 # Del CO₂ al concreto
 
-Exposición del grupo sobre la mineralización de CO₂ en el concreto. El ensayo es de Steffany Milena Anillo Ruiz. Los artículos son de Cristina Isabel Díaz Ropero, Ian David Padilla Oviedo y Samuel David Ramos Moscote. La memoria de dosificación publica K1, K2, K3 y K4.
+Exposición del grupo sobre la mineralización de CO₂ en el concreto. Los artículos son de Cristina Isabel Díaz Ropero, Ian David Padilla Oviedo y Samuel David Ramos Moscote. La memoria de dosificación publica K1, K2, K3 y K4.
 
 ```bash
 npm install

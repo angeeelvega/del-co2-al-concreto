@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { essayAuthor, group } from "../data/content"
+import { group } from "../data/content"
 
 export const SiteFooter = () => {
   return (
@@ -16,8 +16,8 @@ export const SiteFooter = () => {
             ))}
           </ul>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
-            Exposición del grupo. El ensayo «Mineralización de <span className="whitespace-nowrap">CO₂</span> en el concreto» es de {essayAuthor}. Mineralizar
-            para construir con menor huella. Las fotografías de arquitectura y de obra son referencias visuales de
+            Exposición del grupo. Mineralizar para construir con menor huella. Las fotografías de arquitectura y de
+            obra son referencias visuales de
             Unsplash y Pexels. Las figuras del ensayo están señaladas como ilustrativas.
           </p>
         </div>

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { SalaWalker } from "../components/SalaWalker"
-import { articles, checks, essayAuthor, group, methods, rail, stats, variables } from "../data/content"
+import { articles, checks, group, methods, rail, stats, variables } from "../data/content"
 
 const kicker = "text-[0.7rem] font-medium uppercase tracking-[0.22em] text-muted"
 
@@ -32,7 +32,7 @@ const HomePage = () => {
           <div className="mt-10 flex flex-col gap-6 lg:mt-0">
             <div>
               <p className="max-w-sm text-sm leading-relaxed text-muted">
-                Exposición del grupo. El ensayo «Mineralización de <span className="whitespace-nowrap">CO₂</span> en el concreto» es de {essayAuthor}.
+                Exposición del grupo.
               </p>
               <ul className="mt-3 space-y-1">
                 {group.map((person) => (

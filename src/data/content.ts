@@ -1,7 +1,7 @@
 export const group = [
   {
     name: "Steffany Milena Anillo Ruiz",
-    credit: "Ensayo «Mineralización de CO₂ en el concreto»",
+    credit: "",
   },
   {
     name: "Cristina Isabel Díaz Ropero",
@@ -16,8 +16,6 @@ export const group = [
     credit: "Concreto de ultra alto desempeño",
   },
 ] as const
-
-export const essayAuthor = group[0].name
 
 export const rail = [
   {
