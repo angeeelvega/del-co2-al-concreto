@@ -91,7 +91,9 @@ export const ArticlePage = () => {
           >
             Artículos
           </Link>
-          <p className="text-[0.7rem] uppercase tracking-[0.22em] text-paper/70">{article.author}</p>
+          <p className="max-w-xl text-[0.7rem] leading-relaxed uppercase tracking-[0.16em] text-paper/70">
+            {article.author}
+          </p>
           <h1 className="mt-3 max-w-4xl font-serif text-[clamp(2.8rem,7vw,5.6rem)] leading-[0.92] font-medium tracking-[-0.045em] text-paper">
             {article.title}
           </h1>
@@ -111,8 +113,8 @@ export const ArticlePage = () => {
               className="group grid grid-cols-[8rem_1fr] gap-4 border border-line bg-card p-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine sm:grid-cols-[11rem_1fr]"
             >
               <img src={item.image} alt="" className="h-28 w-full object-cover sm:h-32" />
-              <div className="flex flex-col justify-center pr-3">
-                <p className={kicker}>{item.author}</p>
+              <div className="flex min-w-0 flex-col justify-center pr-3">
+                <p className={`${kicker} leading-snug`}>{item.author}</p>
                 <p className="mt-2 font-serif text-2xl leading-tight tracking-[-0.03em] group-hover:italic">
                   {item.title}
                 </p>

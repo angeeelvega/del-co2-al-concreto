@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import { Link, useLocation } from "react-router-dom"
+import { group } from "../data/content"
 
 const links = [
   { href: "/#exposicion", label: "Exposición" },
@@ -95,7 +96,7 @@ export const SiteHeader = () => {
       {menuOpen ? (
         <nav
           id="menu-movil"
-          className="fixed inset-0 z-50 flex flex-col bg-paper px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-6 lg:hidden"
+          className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-paper px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-6 lg:hidden"
           aria-label="Menú móvil"
         >
           <div className="flex items-center justify-between">
@@ -120,7 +121,11 @@ export const SiteHeader = () => {
               </li>
             ))}
           </ul>
-          <p className="mt-auto text-sm text-muted">Steffany Anillo Ruiz</p>
+          <ul className="mt-auto space-y-1 pt-8 text-sm leading-snug text-muted">
+            {group.map((person) => (
+              <li key={person.name}>{person.name}</li>
+            ))}
+          </ul>
         </nav>
       ) : null}
     </>

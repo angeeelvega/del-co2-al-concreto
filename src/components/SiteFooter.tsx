@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { essayAuthor } from "../data/content"
+import { essayAuthor, group } from "../data/content"
 
 export const SiteFooter = () => {
   return (
@@ -10,9 +10,15 @@ export const SiteFooter = () => {
             Del CO₂
             <span className="block italic">al concreto</span>
           </p>
+          <ul className="mt-4 space-y-1 text-sm leading-snug text-ink">
+            {group.map((person) => (
+              <li key={person.name}>{person.name}</li>
+            ))}
+          </ul>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
-            {essayAuthor}. Mineralizar para construir con menor huella. Las fotografías de arquitectura y de obra son
-            referencias visuales de Unsplash y Pexels. Las figuras del ensayo están señaladas como ilustrativas.
+            Exposición del grupo. El ensayo «Mineralización de <span className="whitespace-nowrap">CO₂</span> en el concreto» es de {essayAuthor}. Mineralizar
+            para construir con menor huella. Las fotografías de arquitectura y de obra son referencias visuales de
+            Unsplash y Pexels. Las figuras del ensayo están señaladas como ilustrativas.
           </p>
         </div>
         <nav className="grid grid-cols-2 gap-8 text-sm lg:col-span-4 lg:col-start-8" aria-label="Pie de página">
@@ -24,7 +30,7 @@ export const SiteFooter = () => {
               Artículos
             </Link>
             <Link className="hover:text-pine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine" to="/mezcla">
-              Memoria K1
+              Memoria de mezcla
             </Link>
           </div>
           <div className="flex flex-col gap-3">

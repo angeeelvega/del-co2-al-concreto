@@ -1,4 +1,4 @@
-import { glossary, sources } from "../data/content"
+import { essayAuthor, glossary, group, sources } from "../data/content"
 
 const kicker = "text-[0.7rem] font-medium uppercase tracking-[0.22em] text-muted"
 
@@ -11,8 +11,17 @@ export const SourcesPage = () => {
           De dónde sale cada cifra
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">
-          Bibliografía del ensayo de mineralización y un glosario corto con los términos que usa la exposición.
+          Bibliografía del ensayo «Mineralización de CO₂ en el concreto», de {essayAuthor}, y un glosario corto con
+          los términos que usa la exposición.
         </p>
+        <ul className="mt-8 max-w-xl space-y-2 text-sm leading-snug">
+          {group.map((person) => (
+            <li key={person.name}>
+              <span className="text-ink">{person.name}</span>
+              <span className="text-muted"> · {person.credit}</span>
+            </li>
+          ))}
+        </ul>
       </header>
 
       <ol className="mx-auto mt-14 max-w-[1100px] divide-y divide-line border-y border-line">

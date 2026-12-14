@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { SalaWalker } from "../components/SalaWalker"
-import { articles, checks, essayAuthor, methods, rail, stats, variables } from "../data/content"
+import { articles, checks, essayAuthor, group, methods, rail, stats, variables } from "../data/content"
 
 const kicker = "text-[0.7rem] font-medium uppercase tracking-[0.22em] text-muted"
 
@@ -30,7 +30,18 @@ const HomePage = () => {
             </p>
           </div>
           <div className="mt-10 flex flex-col gap-6 lg:mt-0">
-            <p className="text-sm text-muted">{essayAuthor}</p>
+            <div>
+              <p className="max-w-sm text-sm leading-relaxed text-muted">
+                Exposición del grupo. El ensayo «Mineralización de <span className="whitespace-nowrap">CO₂</span> en el concreto» es de {essayAuthor}.
+              </p>
+              <ul className="mt-3 space-y-1">
+                {group.map((person) => (
+                  <li key={person.name} className="text-sm leading-snug text-ink">
+                    {person.name}
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="flex flex-wrap gap-3">
               <Link
                 to="/#inyeccion"
@@ -42,7 +53,7 @@ const HomePage = () => {
                 to="/mezcla"
                 className="inline-flex h-11 items-center rounded-full border border-line bg-card px-5 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine"
               >
-                Memoria de mezcla K1
+                Memoria de mezcla
               </Link>
             </div>
           </div>
@@ -356,7 +367,8 @@ const HomePage = () => {
               </h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-muted">
-              UHPC, madurez en obra y declaraciones ambientales. Textos de Samuel, Ian y Cristina.
+              UHPC, madurez en obra y declaraciones ambientales. Textos de Cristina Isabel Díaz Ropero, Ian David
+              Padilla Oviedo y Samuel David Ramos Moscote.
             </p>
           </div>
           <ul className="mt-10 grid gap-3 md:grid-cols-3">
@@ -374,7 +386,9 @@ const HomePage = () => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-pine-deep/80 via-pine-deep/15 to-transparent" />
                   <div className="absolute right-0 bottom-0 left-0 p-6 text-paper">
-                    <p className="text-[0.7rem] uppercase tracking-[0.2em] text-paper/70">{article.author}</p>
+                    <p className="max-w-full text-[0.7rem] leading-snug uppercase tracking-[0.14em] text-paper/70">
+                      {article.author}
+                    </p>
                     <h3 className="mt-2 font-serif text-[clamp(1.8rem,3vw,2.5rem)] leading-[1.02] tracking-[-0.03em]">
                       {article.title}
                     </h3>
@@ -392,14 +406,16 @@ const HomePage = () => {
           className="mx-auto grid max-w-[1440px] overflow-hidden bg-ink text-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine lg:grid-cols-12"
         >
           <div className="flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 lg:p-14">
-            <p className="text-[0.7rem] uppercase tracking-[0.22em] text-paper/60">Memoria de dosificación · K1</p>
+            <p className="text-[0.7rem] uppercase tracking-[0.22em] text-paper/60">
+              Memoria de dosificación · K1 a K4
+            </p>
             <div className="mt-10">
               <p className="font-serif text-[clamp(3.2rem,7vw,6rem)] leading-none tracking-[-0.05em]">385,4</p>
               <p className="mt-2 text-paper/70">kg de cemento por metro cúbico</p>
             </div>
             <p className="mt-10 max-w-md text-sm leading-relaxed text-paper/75">
-              f'c 28 MPa · f'cr 32,29 MPa · a/c 0,50 · asentamiento 75 mm · exposición S1. Ocho pasos del ACI
-              PRC-211.1-22 con la NSR-10.
+              Esta placa es K1: f'c 28 MPa, f'cr 32,29 MPa, a/c 0,50, asentamiento 75 mm, exposición S1 y C1. La
+              memoria también trae K2, K3 y K4.
             </p>
           </div>
           <div className="grid grid-cols-2 border-t border-paper/15 lg:col-span-5 lg:border-t-0 lg:border-l">
